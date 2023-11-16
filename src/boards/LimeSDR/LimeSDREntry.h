@@ -1,6 +1,6 @@
 #pragma once
 
-#include "USBGeneric.h"
+#include "USBEntry.h"
 
 namespace lime {
 
